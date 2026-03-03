@@ -1,0 +1,17 @@
+{
+  "name": "workflow",
+  "description": "Structured AI development workflow with plan-first discipline. Includes workflow orchestration, component/rule addition, issue-to-PR automation, implementation review, and release management.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Peter Zheng"
+  },
+  "license": "MIT",
+  "keywords": [
+    "workflow",
+    "planning",
+    "code-review",
+    "issue-to-pr",
+    "release",
+    "skills"
+  ]
+}
